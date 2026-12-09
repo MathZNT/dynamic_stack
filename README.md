@@ -8,5 +8,5 @@ Pilha (`Last In First Out`) alocada dinâmicamente, escrita em C, generalizada p
 
 ## Convenções
 
-- **Elementos válido:** qualquer elemento diferente de NULL que se encaixe no ponteiro opaco é aceito para entrar na pilha.
+- **Elementos válidos:** qualquer elemento diferente de NULL que se encaixe no ponteiro opaco é aceito para entrar na pilha.
 - **Gerenciamento de memória:** na função `killStack` apenas as structs envolvendo a pilha dinâmica são liberadas da memória, liberar os elementos inseridos na pilha será responsabilidade do usuário.
